@@ -1,0 +1,332 @@
+[
+ {
+  "day": 1,
+  "batch_id": "2026-11-01",
+  "as_of": "2026-11-02T02:00:00+00:00",
+  "folder": "day_01",
+  "rows": {
+   "products": 120,
+   "customers": 1525,
+   "orders": 492
+  }
+ },
+ {
+  "day": 2,
+  "batch_id": "2026-11-02",
+  "as_of": "2026-11-03T02:00:00+00:00",
+  "folder": "day_02",
+  "rows": {
+   "products": 120,
+   "customers": 1550,
+   "orders": 450
+  }
+ },
+ {
+  "day": 3,
+  "batch_id": "2026-11-03",
+  "as_of": "2026-11-04T02:00:00+00:00",
+  "folder": "day_03",
+  "rows": {
+   "products": 120,
+   "customers": 1575,
+   "orders": 423
+  }
+ },
+ {
+  "day": 4,
+  "batch_id": "2026-11-04",
+  "as_of": "2026-11-05T02:00:00+00:00",
+  "folder": "day_04",
+  "rows": {
+   "products": 120,
+   "customers": 1600,
+   "orders": 414
+  }
+ },
+ {
+  "day": 5,
+  "batch_id": "2026-11-05",
+  "as_of": "2026-11-06T02:00:00+00:00",
+  "folder": "day_05",
+  "rows": {
+   "products": 120,
+   "customers": 1625,
+   "orders": 428
+  }
+ },
+ {
+  "day": 6,
+  "batch_id": "2026-11-06",
+  "as_of": "2026-11-07T02:00:00+00:00",
+  "folder": "day_06",
+  "rows": {
+   "products": 120,
+   "customers": 1650,
+   "orders": 422
+  }
+ },
+ {
+  "day": 7,
+  "batch_id": "2026-11-07",
+  "as_of": "2026-11-08T02:00:00+00:00",
+  "folder": "day_07",
+  "rows": {
+   "products": 120,
+   "customers": 1675,
+   "orders": 526
+  }
+ },
+ {
+  "day": 8,
+  "batch_id": "2026-11-08",
+  "as_of": "2026-11-09T02:00:00+00:00",
+  "folder": "day_08",
+  "rows": {
+   "products": 120,
+   "customers": 1700,
+   "orders": 505
+  }
+ },
+ {
+  "day": 9,
+  "batch_id": "2026-11-09",
+  "as_of": "2026-11-10T02:00:00+00:00",
+  "folder": "day_09",
+  "rows": {
+   "products": 120,
+   "customers": 1725,
+   "orders": 430
+  }
+ },
+ {
+  "day": 10,
+  "batch_id": "2026-11-10",
+  "as_of": "2026-11-11T02:00:00+00:00",
+  "folder": "day_10",
+  "rows": {
+   "products": 120,
+   "customers": 1750,
+   "orders": 456
+  }
+ },
+ {
+  "day": 11,
+  "batch_id": "2026-11-11",
+  "as_of": "2026-11-12T02:00:00+00:00",
+  "folder": "day_11",
+  "rows": {
+   "products": 120,
+   "customers": 1775,
+   "orders": 418
+  }
+ },
+ {
+  "day": 12,
+  "batch_id": "2026-11-12",
+  "as_of": "2026-11-13T02:00:00+00:00",
+  "folder": "day_12",
+  "rows": {
+   "products": 120,
+   "customers": 1800,
+   "orders": 477
+  }
+ },
+ {
+  "day": 13,
+  "batch_id": "2026-11-13",
+  "as_of": "2026-11-14T02:00:00+00:00",
+  "folder": "day_13",
+  "rows": {
+   "products": 120,
+   "customers": 1825,
+   "orders": 416
+  }
+ },
+ {
+  "day": 14,
+  "batch_id": "2026-11-14",
+  "as_of": "2026-11-15T02:00:00+00:00",
+  "folder": "day_14",
+  "rows": {
+   "products": 120,
+   "customers": 1850,
+   "orders": 504
+  }
+ },
+ {
+  "day": 15,
+  "batch_id": "2026-11-15",
+  "as_of": "2026-11-16T02:00:00+00:00",
+  "folder": "day_15",
+  "rows": {
+   "products": 120,
+   "customers": 1875,
+   "orders": 530
+  }
+ },
+ {
+  "day": 16,
+  "batch_id": "2026-11-16",
+  "as_of": "2026-11-17T02:00:00+00:00",
+  "folder": "day_16",
+  "rows": {
+   "products": 120,
+   "customers": 1900,
+   "orders": 412
+  }
+ },
+ {
+  "day": 17,
+  "batch_id": "2026-11-17",
+  "as_of": "2026-11-18T02:00:00+00:00",
+  "folder": "day_17",
+  "rows": {
+   "products": 120,
+   "customers": 1925,
+   "orders": 413
+  }
+ },
+ {
+  "day": 18,
+  "batch_id": "2026-11-18",
+  "as_of": "2026-11-19T02:00:00+00:00",
+  "folder": "day_18",
+  "rows": {
+   "products": 120,
+   "customers": 1950,
+   "orders": 409
+  }
+ },
+ {
+  "day": 19,
+  "batch_id": "2026-11-19",
+  "as_of": "2026-11-20T02:00:00+00:00",
+  "folder": "day_19",
+  "rows": {
+   "products": 120,
+   "customers": 1975,
+   "orders": 395
+  }
+ },
+ {
+  "day": 20,
+  "batch_id": "2026-11-20",
+  "as_of": "2026-11-21T02:00:00+00:00",
+  "folder": "day_20",
+  "rows": {
+   "products": 120,
+   "customers": 2000,
+   "orders": 404
+  }
+ },
+ {
+  "day": 21,
+  "batch_id": "2026-11-21",
+  "as_of": "2026-11-22T02:00:00+00:00",
+  "folder": "day_21",
+  "rows": {
+   "products": 120,
+   "customers": 2025,
+   "orders": 486
+  }
+ },
+ {
+  "day": 22,
+  "batch_id": "2026-11-22",
+  "as_of": "2026-11-23T02:00:00+00:00",
+  "folder": "day_22",
+  "rows": {
+   "products": 120,
+   "customers": 2050,
+   "orders": 529
+  }
+ },
+ {
+  "day": 23,
+  "batch_id": "2026-11-23",
+  "as_of": "2026-11-24T02:00:00+00:00",
+  "folder": "day_23",
+  "rows": {
+   "products": 120,
+   "customers": 2075,
+   "orders": 440
+  }
+ },
+ {
+  "day": 24,
+  "batch_id": "2026-11-24",
+  "as_of": "2026-11-25T02:00:00+00:00",
+  "folder": "day_24",
+  "rows": {
+   "products": 120,
+   "customers": 2100,
+   "orders": 125
+  }
+ },
+ {
+  "day": 25,
+  "batch_id": "2026-11-25",
+  "as_of": "2026-11-26T02:00:00+00:00",
+  "folder": "day_25",
+  "rows": {
+   "products": 120,
+   "customers": 2125,
+   "orders": 396
+  }
+ },
+ {
+  "day": 26,
+  "batch_id": "2026-11-26",
+  "as_of": "2026-11-27T02:00:00+00:00",
+  "folder": "day_26",
+  "rows": {
+   "products": 120,
+   "customers": 2150,
+   "orders": 429
+  }
+ },
+ {
+  "day": 27,
+  "batch_id": "2026-11-27",
+  "as_of": "2026-11-28T02:00:00+00:00",
+  "folder": "day_27",
+  "rows": {
+   "products": 120,
+   "customers": 2175,
+   "orders": 445
+  }
+ },
+ {
+  "day": 28,
+  "batch_id": "2026-11-28",
+  "as_of": "2026-11-29T02:00:00+00:00",
+  "folder": "day_28",
+  "rows": {
+   "products": 120,
+   "customers": 2200,
+   "orders": 528
+  }
+ },
+ {
+  "day": 29,
+  "batch_id": "2026-11-29",
+  "as_of": "2026-11-30T02:00:00+00:00",
+  "folder": "day_29",
+  "rows": {
+   "products": 120,
+   "customers": 2225,
+   "orders": 537
+  }
+ },
+ {
+  "day": 30,
+  "batch_id": "2026-11-30",
+  "as_of": "2026-12-01T02:00:00+00:00",
+  "folder": "day_30",
+  "rows": {
+   "products": 120,
+   "customers": 2250,
+   "orders": 433
+  }
+ }
+]

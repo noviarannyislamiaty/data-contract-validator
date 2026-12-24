@@ -1,0 +1,55 @@
+day 01 2026-11-01 PASS score=100.00 fails=[]
+day 02 2026-11-02 PASS score=100.00 fails=[]
+day 03 2026-11-03 FAIL score= 97.92 fails=['customers.email.regex']
+day 04 2026-11-04 PASS score=100.00 fails=[]
+day 05 2026-11-05 PASS score=100.00 fails=[]
+day 06 2026-11-06 FAIL score= 98.25 fails=['orders.schema', 'orders.unit_price.distribution']
+day 07 2026-11-07 PASS score=100.00 fails=[]
+day 08 2026-11-08 PASS score=100.00 fails=[]
+day 09 2026-11-09 FAIL score= 98.04 fails=['customers.email.null_rate']
+day 10 2026-11-10 PASS score=100.00 fails=[]
+day 11 2026-11-11 PASS score=100.00 fails=[]
+day 12 2026-11-12 FAIL score= 97.95 fails=['orders.order_id.unique', 'orders.order_id.primary_key']
+day 13 2026-11-13 PASS score=100.00 fails=[]
+day 14 2026-11-14 PASS score=100.00 fails=[]
+day 15 2026-11-15 FAIL score= 98.97 fails=['orders.product_id.foreign_key']
+day 16 2026-11-16 PASS score=100.00 fails=[]
+day 17 2026-11-17 PASS score=100.00 fails=[]
+day 18 2026-11-18 FAIL score= 98.97 fails=['orders.order_ts.freshness']
+day 19 2026-11-19 PASS score=100.00 fails=[]
+day 20 2026-11-20 PASS score=100.00 fails=[]
+day 21 2026-11-21 FAIL score= 98.97 fails=['orders.quantity.type']
+day 22 2026-11-22 PASS score=100.00 fails=[]
+day 23 2026-11-23 PASS score=100.00 fails=[]
+day 24 2026-11-24 FAIL score= 98.97 fails=['orders.row_count']
+day 25 2026-11-25 PASS score=100.00 fails=[]
+day 26 2026-11-26 PASS score=100.00 fails=[]
+day 27 2026-11-27 FAIL score= 98.97 fails=['orders.status.distribution']
+day 28 2026-11-28 PASS score=100.00 fails=[]
+day 29 2026-11-29 PASS score=100.00 fails=[]
+day 30 2026-11-30 PASS score=100.00 fails=[]
+
+incident detection rate: 9/9 | false-alarm clean days: 0/21 | quarantine TP rows 251/251 (flagged 251)
+CI exit codes: day02=0 day15=1 | SQLite parity: True | mean 44.4 ms/batch
+robustness: 1/300 clean batches raised an alarm {'orders.row_count': 1}
+  sweep null_spike         magnitude=0.02   detected 0/10
+  sweep null_spike         magnitude=0.04   detected 4/10
+  sweep null_spike         magnitude=0.06   detected 10/10
+  sweep null_spike         magnitude=0.1    detected 10/10
+  sweep null_spike         magnitude=0.35   detected 10/10
+  sweep partial_load       magnitude=0.95   detected 0/10
+  sweep partial_load       magnitude=0.85   detected 0/10
+  sweep partial_load       magnitude=0.75   detected 1/10
+  sweep partial_load       magnitude=0.6    detected 10/10
+  sweep partial_load       magnitude=0.3    detected 10/10
+  sweep distribution_shift magnitude=0.02   detected 0/10
+  sweep distribution_shift magnitude=0.05   detected 0/10
+  sweep distribution_shift magnitude=0.1    detected 0/10
+  sweep distribution_shift magnitude=0.2    detected 10/10
+  sweep distribution_shift magnitude=0.37   detected 10/10
+  sweep late_data          magnitude=6      detected 0/10
+  sweep late_data          magnitude=24     detected 0/10
+  sweep late_data          magnitude=30     detected 10/10
+  sweep late_data          magnitude=36     detected 10/10
+  sweep late_data          magnitude=72     detected 10/10
+outputs written to /home/user/portofolio/harian/2026-12-20/data-contract-validator/outputs

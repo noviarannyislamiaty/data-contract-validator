@@ -1,0 +1,46 @@
+# Data contract for the daily e-commerce batch of "Kestrel Goods" (fictional retailer).
+contract: kestrel_ecommerce_daily
+version: 3
+owner: data-platform@kestrel-goods.example
+description: Daily orders batch plus customer and product snapshots.
+
+tables:
+  products:
+    primary_key: product_id
+    columns:
+      product_id: {type: string, nullable: false, unique: true, regex: '^P-\d{4}$'}
+      name:       {type: string, nullable: false}
+      category:   {type: string, nullable: false, allowed: [electronics, home, beauty, toys, grocery, sports]}
+      list_price: {type: float, nullable: false, min: 0.5, max: 2000}
+      active:     {type: boolean, nullable: false}
+    row_count: {method: zscore, threshold: 3.0, min_history: 7, min_rows: 50}
+
+  customers:
+    primary_key: customer_id
+    columns:
+      customer_id:  {type: string, nullable: false, unique: true, regex: '^C-\d{5}$'}
+      email:        {type: string, nullable: true, max_null_fraction: 0.05,
+                     regex: '^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$'}
+      country:      {type: string, nullable: false, allowed: [ID, SG, MY, TH, VN, PH]}
+      signup_date:  {type: datetime, nullable: false}
+      loyalty_tier: {type: string, nullable: true, allowed: [bronze, silver, gold]}
+    row_count: {method: zscore, threshold: 3.0, min_history: 7}
+
+  orders:
+    primary_key: order_id
+    columns:
+      order_id:       {type: string, nullable: false, unique: true, regex: '^ORD-\d{8}-\d{5}$'}
+      customer_id:    {type: string, nullable: false, references: customers.customer_id}
+      product_id:     {type: string, nullable: false, references: products.product_id}
+      quantity:       {type: integer, nullable: false, min: 1, max: 50}
+      unit_price:     {type: float, nullable: false, min: 0.1, max: 2000}
+      discount:       {type: float, nullable: false, min: 0, max: 0.6}
+      status:         {type: string, nullable: false,
+                       allowed: [placed, shipped, delivered, cancelled, returned]}
+      payment_method: {type: string, nullable: false, allowed: [card, ewallet, bank_transfer, cod]}
+      order_ts:       {type: datetime, nullable: false}
+    freshness: {column: order_ts, max_age_hours: 30}
+    row_count: {method: zscore, threshold: 3.0, min_history: 7, window: 30}
+    distributions:
+      - {column: status, method: psi, threshold: 0.25, severity: error}
+      - {column: unit_price, method: psi, threshold: 0.25, severity: warn}
